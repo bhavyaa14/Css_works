@@ -1,0 +1,130 @@
+.grid-container{
+    width: 75%;
+    height: 900px;
+    border: 1px solid black;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 10px;
+    background-color: rgb(54, 12, 94);
+    border-radius: 5px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.grid-item{
+    background-color: rgb(61, 61, 122);
+    color: white;
+    padding: 40px;
+}
+
+.grid-item:nth-child(1){
+   grid-column: 1/4;
+}
+
+.grid-item:nth-child(2){
+    grid-row: 2/4;
+   
+}
+
+.grid-item:nth-child(3){
+    grid-row: 2/5;
+    
+}
+
+.grid-item:nth-child(5){
+    grid-row: 3/6;
+   
+}
+
+.grid-item:nth-child(6){
+   grid-row: 4/6;
+   
+}
+.grid-item:nth-child(7){
+    background-color: red;
+}
+
+
+.june{
+    width: 55%;
+    height: 150px;
+    border: 30px solid rgb(24, 117, 211);
+    border-radius: 50%;
+    padding: 20px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.menubox{
+    width: 100%;
+    background-color: rgb(7, 157, 238);
+    text-align: center;
+}
+.name{
+    width: 75%;
+    height: 190px;
+    margin-left: auto;
+    margin-right: auto;  
+   
+}
+.name>img{
+    width: 200px;
+    height: 180px;
+    border-radius: 50%;
+}
+.anne{
+    text-align: center;   
+}
+
+.sub{
+    width: 70%;
+    height: 50px;
+    background-color: rgb(16, 168, 229);
+    color: white;
+    border: 2px solid rgb(52, 172, 236);
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    border-radius: 5px;   
+}
+
+.sign{
+    width: 70%;
+    height: 50px;
+    background-color: rgba(212, 21, 21, 0.97);
+    color: white;
+    border: 2px solid rgb(185, 32, 32);
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    border-radius: 5px;
+    
+}
+.center{
+    text-align: center;
+    margin-top: 50px;
+    
+}
+
+.detail{
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+.facebook{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(0, 0, 255);
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 40px;
+}
+.weather{
+    width: 100%;
+    background-color: red;
+    border: 1px solid rgb(216, 115, 115);
+}

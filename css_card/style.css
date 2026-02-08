@@ -1,0 +1,18 @@
+.card{
+    border: 2px solid brown;
+    border-radius: 5px;
+    background-color:#ff7d61 ;
+    width: 300px;
+    height: 400px;
+}
+
+.card-title{
+    text-align: center;
+    color: #ffbd51;
+    text-decoration: underline;
+}
+
+.card{
+    text-align: center;
+    color:#c8fcea ;
+}

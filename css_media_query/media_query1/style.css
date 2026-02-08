@@ -1,0 +1,25 @@
+body{
+
+    background-color: green;
+    color: white;
+}
+
+.mobile-app{
+    display: none;
+}
+
+@media(max-width:500px){
+
+    body{
+        background-color: white;
+        color: black;
+    }
+
+    .desk-top{
+        display: none;
+    }
+
+    .mobile-app{
+        display: block;
+    }
+}

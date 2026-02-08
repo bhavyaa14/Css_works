@@ -1,0 +1,13 @@
+.border-success{
+    border: 2px solid green;
+    border-radius: 10px;
+}
+
+.border-danger{
+    border: 2px solid red;
+    border-radius: 10px;
+}
+.border-dark{
+    border: 2px solid black;
+    border-radius: 10px;
+}

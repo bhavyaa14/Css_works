@@ -1,0 +1,31 @@
+/* 
+select{
+property:value;
+property:value;
+}
+ */
+
+ h1{
+color: blue;
+ }
+
+ h2{
+    color: yellow;
+ }
+
+ #head{
+   color: green;
+ }
+
+ #second-head{
+   color: blueviolet;
+ }
+ .text-success{
+   color: green;
+ }
+ .text-warning{
+   color: yellow;
+ }
+ .text-danger{
+   color: red;
+ }
